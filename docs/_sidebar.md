@@ -81,6 +81,10 @@
   - [Worker](/docs/vip2/vip-worker.md)
 
 - Suporte
+    - Incidentes
+      - [Diagnóstico de falhas em ligações](/docs/suporte/incidentes/diagnostico-falhas-ligacoes.md)
+      - [Diagnóstico de indisponibilidade geral dos ramais](/docs/suporte/incidentes/indisponibilidade-geral-ramais.md)
+    - [Criação e configuração de tronco SIP com operadora externa](/docs/suporte/tronco-sip-operadora-externa.md)
     - [Comandos Asterisk](/docs/suporte/comandos-asterisk.md)
     - [Bloqueio e desbloqueio de ligações](/docs/suporte/bloqueio-desbloqueio-ligacoes.md)
     - [Excluir filas do VIP](/docs/suporte/excluir-filas.md)
@@ -90,6 +94,7 @@
     - [Softphones](/docs/suporte/softphones.md)
     - [Implantação de clientes](/docs/suporte/implantacao-clientes.md)
     - [WhatsApp Business API](/docs/suporte/whatsapp-business-api.md)
+    - [Configuração do WhatsApp no sistema WIP](/docs/suporte/configuracao-whatsapp-wip.md)
     - [Grupos e pesquisa de satisfação](/docs/suporte/grupos-e-pesquisa-satisfacao.md)
     - [Pesquisa reversa no Ubuntu](/docs/suporte/pesquisa-reversa-ubuntu.md)
     - [Verificar status de serviços](/docs/suporte/verificar-status-servicos.md)

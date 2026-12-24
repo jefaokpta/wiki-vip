@@ -95,6 +95,7 @@
     - [Configurar Voicemail](/docs/suporte/voicemail.md)
     - [Instalar codecs](/docs/suporte/codecs.md)
     - [Softphones](/docs/suporte/softphones.md)
+    - [Tutorial PortSIP - Cliente x Técnico](/docs/suporte/portsip.md)
     - [Implantação de clientes](/docs/suporte/implantacao-clientes.md)
     - [WhatsApp Business API](/docs/suporte/whatsapp-business-api.md)
     - [Configuração do WhatsApp no sistema WIP](/docs/suporte/configuracao-whatsapp-wip.md)
